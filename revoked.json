@@ -1,5 +1,7 @@
 {
-  "revoked": [],
+  "revoked": [
+    "f9cf7297"
+  ],
   "disable_all": false,
-  "updated": "2026-12-12T13:08:06+00:00"
+  "updated": "2026-12-12T13:41:48+00:00"
 }
