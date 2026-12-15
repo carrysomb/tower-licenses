@@ -1,0 +1,13 @@
+{
+  "versions": [
+    {
+      "version": "1.3.1",
+      "url": "https://github.com/carrysomb/tower-licenses/releases/download/v1.3.1/FearNMYTHICS.exe",
+      "sha256": "40b227b6123998125c6d85853d77904353dd0b8b79e2a97db961577700b5ef48",
+      "size": 18245230,
+      "sig": "68pzA_ZUL1r27lswG-eB2jNuOAx7qgUwe-q_ZQEAo5MerteJJU2dvD0HksSZhhWmoaxGR6VrmrODbqL3wpZdDw",
+      "notes": "v1.3.1\nSlight adjustments\nAutomatic Updates Toggle sorry i didnt think to add that its a no brainer\nAuto Send Logs Toggleoption to not get logs automatically sent in the server and instead have them go to a folder\nPrevious Versions if for some reason you'd like to go to a previous version there is a list (wont work for any versions before this one but future versions should save, send a ticket for any problems regarding this feature)",
+      "published": "2026-12-15T19:10:01+00:00"
+    }
+  ]
+}
